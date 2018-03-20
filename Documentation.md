@@ -15,6 +15,6 @@ CLIENTSECRET=
 
 # samo random string, like password
 JWTSECRET= 
-# development for local testing
+# use development for local testing
 NODE_ENV=development 
 ```
