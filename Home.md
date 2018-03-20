@@ -1,5 +1,4 @@
 **Documentation**
 
-[[Project overview]]
-
-[[Environment variables]]
+- [[Project overview]]
+- [[Environment variables]]
