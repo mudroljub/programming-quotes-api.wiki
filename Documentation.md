@@ -1,1 +1,1 @@
-[Environment variables](Environment variables)
+[Environment variables](https://github.com/skolakoda/baza-podataka/wiki/Environment-variables)
