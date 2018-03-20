@@ -2,6 +2,7 @@ How to develop baza-podataka
 
 ### Environment variables
 
+```
 # Database credentials (obtain from MongoDB)
 DB_NAME=
 DB_USER=
@@ -16,3 +17,4 @@ CLIENTSECRET=
 JWTSECRET= 
 # development for local testing
 NODE_ENV=development 
+```
