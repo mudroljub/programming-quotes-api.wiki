@@ -1,4 +1,4 @@
-How to develop baza-podataka
+To start project locally, you need to create `.env` file, for environment variables. To obtain credentials, you should create testing MongoDB database.
 
 ### Environment variables
 
