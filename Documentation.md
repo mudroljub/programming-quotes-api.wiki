@@ -1,4 +1,4 @@
-To start project locally, you need to create `.env` file, for environment variables. To obtain credentials, you should create testing MongoDB database.
+To start project locally, you need to create `.env` file, with the following environment variables:
 
 ### Environment variables
 
@@ -18,3 +18,5 @@ JWTSECRET=
 # use development for local testing
 NODE_ENV=development 
 ```
+
+To obtain credentials, you should create testing MongoDB database.
