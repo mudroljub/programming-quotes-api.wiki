@@ -11,7 +11,7 @@ DB_DOMAIN=
 CLIENTID=
 CLIENTSECRET=
 
-# some random string, like password
+# whatever random string you like
 JWTSECRET= 
 # use development for local testing
 NODE_ENV=development 
