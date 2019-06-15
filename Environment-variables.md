@@ -8,8 +8,8 @@ DB_PASSWORD=
 DB_DOMAIN=
 
 # OAuth 2.0 client IDs (obtain from Google API Console)
-CLIENTID=
-CLIENTSECRET=
+GOOGLE_CLIENT_ID=
+GOOGLE_CLIENT_SECRET=
 
 # whatever random string you like
 JWTSECRET= 
