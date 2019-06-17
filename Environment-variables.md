@@ -13,9 +13,9 @@ GOOGLE_CLIENT_SECRET=
 # obtain from Github
 GITHUB_CLIENT_ID=
 GITHUB_CLIENT_SECRET=
-
 # whatever random string you like
-JWTSECRET= 
+JWTSECRET=
+
 # use development for local testing
 NODE_ENV=development 
 ```
